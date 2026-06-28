@@ -11,7 +11,7 @@ private:
     char board[3][3];
     char currentPlayer;
 
-    // --- СЛУЖБОВІ МЕТОДИ (Приватні, бо потрібні тільки класу) ---
+    // --- СЛУЖБОВІ МЕТОДИ  ---
 
     void clearScreen() {
 #ifdef _WIN32
@@ -89,7 +89,7 @@ private:
         }
     }
 
-    // --- РЕЖИМИ ГРИ (Приватні, викликаються тільки з меню) ---
+    // --- РЕЖИМИ ГРИ  ---
 
     void playPvP() {
         resetBoard();
@@ -160,7 +160,7 @@ private:
         }
     }
 
-    // --- ОБРОБКА ПОМИЛОК (RAGE QUIT) ---
+    // --- ОБРОБКА ПОМИЛОК ---
     void handleInvalidInput() {
         int randomMsg = rand() % 6;
 
@@ -228,7 +228,7 @@ public:
                 std::cout << "I always come back!" << std::endl;
                 break;
             default:
-                // Викликаємо наш спеціальний метод для обробки помилок
+                // Викликаємо метод для обробки помилок
                 handleInvalidInput();
                 break;
             }
